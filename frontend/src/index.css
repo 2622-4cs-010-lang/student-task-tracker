@@ -1,0 +1,172 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f6f4fb;
+  color: #302b3b;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.page {
+  width: min(100% - 40px, 900px);
+  margin: 45px auto;
+  padding: 38px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 35px rgba(73, 52, 99, 0.08);
+}
+
+.page h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #76549a;
+  margin-bottom: 8px;
+}
+
+.page > p {
+  color: #81788d;
+  margin-bottom: 28px;
+}
+
+.page h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #624582;
+  margin: 30px 0 18px;
+}
+
+.page h3 {
+  font-size: 17px;
+  color: #4c3b60;
+  margin: 12px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 22px;
+  background: #faf7fd;
+  border: 1px solid #eee5f5;
+  border-radius: 15px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e2d8ec;
+  border-radius: 9px;
+  background: #fff;
+  color: #302b3b;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #a77abf;
+  box-shadow: 0 0 0 3px rgba(167, 122, 191, 0.12);
+}
+
+textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 11px 18px;
+  background: #8d69ac;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #73518f;
+  transform: translateY(-1px);
+}
+
+form button {
+  width: fit-content;
+}
+
+.page > label {
+  display: inline-block;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.page > select {
+  max-width: 220px;
+  margin-bottom: 18px;
+}
+
+.page h3:has(+ p) {
+  margin-top: 20px;
+}
+
+.page > div:not(:first-child) {
+  margin-top: 15px;
+}
+
+.page hr {
+  border: none;
+  border-top: 1px solid #eee7f3;
+  margin: 18px 0;
+}
+
+.page div > button {
+  margin: 8px 8px 8px 0;
+}
+
+.error {
+  color: #c03954;
+  background: #fff0f2;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+@media (max-width: 600px) {
+  .page {
+    width: calc(100% - 24px);
+    margin: 18px auto;
+    padding: 20px 16px;
+    border-radius: 14px;
+  }
+
+  .page h1 {
+    font-size: 29px;
+  }
+
+  .page h2 {
+    font-size: 22px;
+  }
+
+  form {
+    padding: 15px;
+  }
+
+  button {
+    padding: 10px 13px;
+  }
+}
